@@ -1,0 +1,9 @@
+scripts/motion.js mein TARGETS list ke andar, [".proj-btns"] ke baad ye add karein
+(pehle ek comma lagayein):
+
+    [".art-meta"], [".art-h"], [".art-table"], [".art-flow"], [".art-nav"]
+
+Misal:   ... [".proj-note"], [".proj-btns"],
+         [".art-meta"], [".art-h"], [".art-table"], [".art-flow"], [".art-nav"]
+      ];
+(Ye optional hai: iske bina articles chalte hain, bas scroll animation kam hogi.)

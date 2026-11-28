@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-LIVE-URL/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/articles/rag-chatbot.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/articles/fastapi-titanic.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/articles/tfidf-vs-transformers.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/projects/rag-chatbot.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/projects/ml-api-project.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/projects/urdu-sentiment.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://YOUR-LIVE-URL/projects/resume-analyzer.html</loc><lastmod>2026-11-28</lastmod></url>
+</urlset>
